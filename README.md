@@ -5,6 +5,5 @@ Top page of https://ishiworks.net/ — small browser games: data-driven simulati
 - [Until You're Human (人間になるまで)](https://ishiworks.net/ningen-ni-naru-made/)
 - [この広告、閉じられる？](https://ishiworks.net/ad-escape/)
 - [灯をとりもどせ](https://ishiworks.net/akari/)
-- [今日の一曲](https://kyou.ishiworks.net/)
 - [ツッコミ。](https://tsukkomi.ishiworks.net/)
 - [1等まで何年？](https://ishiworks.net/ichitou-made/)
