@@ -7,3 +7,4 @@ Top page of https://ishiworks.net/ — small browser games: data-driven simulati
 - [灯をとりもどせ](https://ishiworks.net/akari/)
 - [ツッコミ。](https://tsukkomi.ishiworks.net/)
 - [1等まで何年？](https://ishiworks.net/ichitou-made/)
+- [同じ誕生日の人は日本に何人？](https://ishiworks.net/onaji-tanjoubi/)

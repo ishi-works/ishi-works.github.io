@@ -7,3 +7,4 @@ Sitemap: https://ishiworks.net/manzai-gacha/sitemap.xml
 Sitemap: https://ishiworks.net/ad-escape/sitemap.xml
 Sitemap: https://ishiworks.net/akari/sitemap.xml
 Sitemap: https://ishiworks.net/ichitou-made/sitemap.xml
+Sitemap: https://ishiworks.net/onaji-tanjoubi/sitemap.xml
